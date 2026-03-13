@@ -1,0 +1,26 @@
+[08-12-2025 02:14:07 INF] User profile is available. Using '/Users/dev00w/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest. 
+ [08-12-2025 02:14:08 INF] Now listening on: https://localhost:5001 
+ [08-12-2025 02:14:08 INF] Now listening on: http://localhost:5000 
+ [08-12-2025 02:14:08 INF] Application started. Press Ctrl+C to shut down. 
+ [08-12-2025 02:14:08 INF] Hosting environment: Development 
+ [08-12-2025 02:14:08 INF] Content root path: /Users/dev00w/RiderProjects/Web8APIPro/SchoolApp 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger - null null 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger - 301 0 null 24.2016ms 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 73.4726ms 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - null null 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - null null 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - null null 
+ [08-12-2025 02:14:08 INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A' 
+ [08-12-2025 02:14:08 INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A' 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 19.6171ms 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - 200 152034 text/css 20.7286ms 
+ [08-12-2025 02:14:08 INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A' 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 26.6078ms 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null 
+ [08-12-2025 02:14:08 INF] Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - null null 
+ [08-12-2025 02:14:08 INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A' 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - 200 628 image/png 1.2375ms 
+ [08-12-2025 02:14:08 INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 95.5091ms 
+ [08-12-2025 02:16:15 INF] Application is shutting down... 
+ 
